@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Nebula Games
+Comment=Менеджер ігор Steam: каталог, маніфести та Vapor Forge
+Exec=python3 @DEST@/app.py
+Path=@DEST@
+Icon=nebula-games
+Terminal=false
+Categories=Game;Utility;
+Keywords=steam;games;manifest;vapor;forge;nebula;
+StartupNotify=true
